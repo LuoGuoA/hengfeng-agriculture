@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 恒丰农业</title>
+    <meta name="description" content="联系恒丰农业，获取种子、农药、化肥、农膜及农产品相关咨询和服务。">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌱</div>
+                <span>恒丰农业</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="products.html">产品中心</a></li>
+                <li><a href="news.html">新闻动态</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面横幅 -->
+    <section class="hero" style="height: 50vh;">
+        <div class="hero-content">
+            <h1>联系我们</h1>
+            <p>期待为您服务，欢迎咨询洽谈</p>
+        </div>
+    </section>
+
+    <!-- 联系信息 -->
+    <section class="contact" style="padding-top: 80px;">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>联系方式</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>联系电话</h4>
+                            <p>400-XXX-XXXX</p>
+                            <p>固话：0XX-XXXXXXX</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>手机号码</h4>
+                            <p>138-XXXX-XXXX（张经理）</p>
+                            <p>139-XXXX-XXXX（李经理）</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>电子邮箱</h4>
+                            <p>hengfeng@xxx.com</p>
+                            <p>sales@hengfeng.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>公司地址</h4>
+                            <p>XX省XX市XX区XX路XX号</p>
+                            <p>邮编：XXXXXX</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>营业时间</h4>
+                            <p>周一至周六：8:00 - 18:00</p>
+                            <p>周日：9:00 - 16:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 联系表单 -->
+                <div class="contact-form">
+                    <h3 style="font-size: 24px; color: #2d5a27; margin-bottom: 25px;">在线留言</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>您的姓名 *</label>
+                            <input type="text" placeholder="请输入您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label>联系电话 *</label>
+                            <input type="tel" placeholder="请输入您的电话号码" required>
+                        </div>
+                        <div class="form-group">
+                            <label>电子邮箱</label>
+                            <input type="email" placeholder="请输入您的邮箱地址">
+                        </div>
+                        <div class="form-group">
+                            <label>咨询类型</label>
+                            <select style="width:100%; padding:12px 15px; border:1px solid #ddd; border-radius:5px; font-size:14px; font-family:inherit;">
+                                <option>请选择咨询类型</option>
+                                <option>种子咨询</option>
+                                <option>农药咨询</option>
+                                <option>化肥咨询</option>
+                                <option>农膜咨询</option>
+                                <option>农产品采购</option>
+                                <option>合作洽谈</option>
+                                <option>其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>留言内容 *</label>
+                            <textarea placeholder="请输入您要咨询的内容..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">提交留言</button>
+                    </form>
+                    <div id="formMessage" style="margin-top: 15px; padding: 12px; border-radius: 5px; display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图占位 -->
+    <section style="padding: 0; background: #f8f9fa;">
+        <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #e8f5e9, #c8e6c9); display: flex; align-items: center; justify-content: center; color: #2d5a27; font-size: 18px;">
+            <div style="text-align: center;">
+                <div style="font-size: 48px; margin-bottom: 15px;">🗺️</div>
+                <p>此处可嵌入百度地图或高德地图</p>
+                <p style="font-size: 14px; color: #666; margin-top: 10px;">显示公司具体位置，方便客户导航到店</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>恒丰农业</h3>
+                    <p>专业从事种子、农药、化肥、农膜及农产品业务，致力于为现代农业提供优质产品和服务。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="news.html">新闻动态</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系方式</h3>
+                    <p>电话：400-XXX-XXXX</p>
+                    <p>邮箱：hengfeng@xxx.com</p>
+                    <p>地址：XX省XX市XX区XX路XX号</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 恒丰农业 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
